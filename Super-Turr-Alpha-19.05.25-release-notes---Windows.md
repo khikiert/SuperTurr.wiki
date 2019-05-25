@@ -36,8 +36,8 @@ sprite animation frames are specified in:
 
 level tilesets are specified in:
    - **data\images\tilesets\supertux.stgt**
-   - **\main.stgt**
-   - **\[other].stgt**
+   - **data\images\tilesets\main.stgt**
+   - **data\images\tilesets\[others].stgt**
 
 edit appropriate ones of the above to change the set used in levels editor.
 
