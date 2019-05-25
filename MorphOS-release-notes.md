@@ -96,7 +96,7 @@ using additional sfx from the following games:
    - Turrican II (Amiga version by Factor 5)
    - Turrican 3 (Amiga version by Factor 5)
 
-the Super Turr Alpha 19.05.25 MorphOS distribution contains following music modules:
+the Super Turr Alpha 19.05.25 distribution contains following music modules:
    - [Gods Title Remix](http://amp.dascene.net/downmod.php?index=6500) by Barry Leitch
    - [Turrican Chip RMX](https://modarchive.org/index.php?request=view_by_moduleid&query=144894) by Malibu
 
