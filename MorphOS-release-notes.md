@@ -2,8 +2,9 @@
 
 ### GAME CONTENTS
 
-the MorphOS SuperTurr Alpha 19.05.25 distribution contains:
+the [MorphOS SuperTurr Alpha 19.05.25](https://github.com/khikiert/SuperTurr/releases/tag/MorphOSAlpha19.05.25) distribution contains:
 1. SuperTurr-Alpha190525-MorphOS.lha archive
+
    - game source code (/src directory)
    - gfx/sfx/music/game data (/data directory)
    - MorphOS game binary (super_turr)
@@ -12,7 +13,8 @@ the MorphOS SuperTurr Alpha 19.05.25 distribution contains:
      distribution and required for running the game or compiling the sources
      (note: configure.ac and Makefile.am contents have been modified a bit to
      get rid of warnings throwed by autogen.sh)
-2. the file you're reading (SuperTurr-Alpha190525-MorphOS_README.txt)
+
+2. readme file (SuperTurr-Alpha190525-MorphOS_README.txt)
 
 
 -------------------------------------------------------------------------------
@@ -26,6 +28,7 @@ you can edit the game levels by using the built-in editor. It isn't very
 comfortable at this point, though, as the number of tiles you can choose from 
 is limited to about 20 which is quite insufficient when the Super Turr levels
 are built of hundreds of them...<br>
+
 the map tiles are specified in:
    - **/data/images/worldmap/antarctica.stwt**
 
