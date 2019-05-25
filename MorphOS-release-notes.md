@@ -71,6 +71,43 @@ installed on Mac Mini running MorphOS 3.10
 
 -------------------------------------------------------------------------------
 
+### CREDITS
+
+Super Turr is a fan-made remake based on [Super Tux 0.1.3 source code](https://sourceforge.net/projects/super-tux/files/supertux/0.1.3/).
+	
+the main game character is based on Turrican character created by Manfred Trenz.
+
+the **Alpha 19.05.25** version uses additional gfx from the following games:
+   - Gods ([Windows remake by JOTD](http://jotd.pagesperso-orange.fr/gods/),
+   - original Amiga game graphics designed by Bitmap Brothers)
+   - Turrican (Amiga version by Factor 5)
+   - Turrican II (Amiga version by Factor 5)
+   - Turrican 3 (Amiga version by Factor 5)
+   - Super Turrican (SNES version by Factor 5)
+   - Turrican 2005 (Mobile version by THQ)
+
+map tiles by [Buch](https://opengameart.org/users/buch)
+
+title screen background image:
+   - [https://meowx.com/](https://meowx.com/)
+   - [https://opengameart.org/content/magma-spacescapes](https://opengameart.org/content/magma-spacescapes)
+
+using additional sfx from the following games:
+   - Turrican (Amiga version by Factor 5)
+   - Turrican II (Amiga version by Factor 5)
+   - Turrican 3 (Amiga version by Factor 5)
+
+the Super Turr Alpha 19.05.25 Windows distribution contains following music modules:
+   - [Gods Title Remix](http://amp.dascene.net/downmod.php?index=6500) by Barry Leitch
+   - [Turrican Chip RMX](https://modarchive.org/index.php?request=view_by_moduleid&query=144894) by Malibu
+
+the remake idea, music (except the modules mentioned above), gfx modifications,
+additional sprite frames, sfx ripping, source code modifications and putting
+it all together by snajper :: snajperx (at) wp.pl
+
+
+-------------------------------------------------------------------------------
+
 ### COPYING AND LICENSE
 
 Super Turr Alpha 19.05.25 MorphOS release is distributed under the GNU GPL license. For details, see the COPYING
