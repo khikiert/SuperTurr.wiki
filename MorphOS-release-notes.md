@@ -48,7 +48,7 @@ edit appropriate ones of the above to change the set used in levels editor.
 ### SYSTEM REQUIREMENTS
 
 powerSDL libraries are required to run Super Turr on MorphOS. Download
-them from http://aminet.net, then run Install.
+them from [aminet](http://aminet.net), then run Install.
 launch the game by running super_turr
 
 the included binary was succesfully tested with powerSDL 16.1 libraries
