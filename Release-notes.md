@@ -63,8 +63,7 @@ In general, it should run on any Windows version that supports Super Tux 0.1.3
 
 ### System requirements - MorphOS
 
-powerSDL libraries are required to run Super Turr on MorphOS. [Download
-them from aminet](http://aminet.net/package/dev/misc/powersdl_sdk), then run Install.
+[powerSDL libraries](http://aminet.net/package/dev/misc/powersdl_sdk) are required to run Super Turr on MorphOS.
 Launch the game by running super_turr
 
 The included binary was succesfully tested with powerSDL 16.1 libraries
