@@ -1,7 +1,7 @@
 # Super Turr Changelog
 
 ## version: Alpha 19.05.25
-**1. build state**
+### Build state
    - several levels has been initially edited (replaced background, music, enemies
   and most tiles):<br>
 	Welcome to Walkers Island<br>
@@ -29,6 +29,6 @@
   a preview of what the gameplay looks like in its current state (and also to
   show that the project is not dead yet ;))
 
-**2. releases**
-   - [game binary & sources for Windows](https://github.com/khikiert/SuperTurr/releases/tag/WindowsAlpha19.05.25)
-   - [game binary & sources for MorphOS](https://github.com/khikiert/SuperTurr/releases/tag/MorphOSAlpha19.05.25)
+### Releases
+   - [game binary and sources for Windows](https://github.com/khikiert/SuperTurr/releases/tag/WindowsAlpha19.05.25)
+   - [game binary and sources for MorphOS](https://github.com/khikiert/SuperTurr/releases/tag/MorphOSAlpha19.05.25)
