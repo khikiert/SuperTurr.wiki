@@ -25,7 +25,7 @@ General game rules are much like in any [Super Mario Bros.](https://en.wikipedia
   it's highly adviced not to stand in the range of that explosion (the T2 one
   acts somewhat similar to the original, except that it doesn't explode when
   hitting a wall, but it does after jumping on it 5 times)
-* swimming slows down player and enemies movement (except the swim-walkers)
+* swimming slows down player and enemies movement
 * default key bindings are set as follows:
    - move right : right arrow
    - move left : left arrow
