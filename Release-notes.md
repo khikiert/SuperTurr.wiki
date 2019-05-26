@@ -119,9 +119,9 @@ edit appropriate ones of the above to change the set used in levels editor.
 
 Super Turr is a fan-made remake based on [Super Tux 0.1.3 source code](https://sourceforge.net/projects/super-tux/files/supertux/0.1.3/).
 	
-the main game character is based on Turrican character created by Manfred Trenz.
+the main game character is based on Turrican character created by [Manfred Trenz](https://en.wikipedia.org/wiki/Manfred_Trenz).
 
-the **Alpha 19.05.25** version uses additional gfx from the following games:
+the **Alpha 19.05.25** release uses additional gfx from the following games:
    - [Gods](https://en.wikipedia.org/wiki/Gods_(video_game)) (original Amiga game graphics designed by [Bitmap Brothers](https://en.wikipedia.org/wiki/The_Bitmap_Brothers), Super Turr uses tiles taken from [Windows remake by JOTD](http://jotd.pagesperso-orange.fr/gods/))
    - [Turrican](https://en.wikipedia.org/wiki/Turrican) (Amiga version by [Factor 5](https://en.wikipedia.org/wiki/Factor_5))
    - [Turrican II: The Final Fight](https://en.wikipedia.org/wiki/Turrican_II:_The_Final_Fight) (Amiga version by Factor 5)
