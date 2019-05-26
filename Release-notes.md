@@ -155,6 +155,7 @@ it all together by snajper
 ### Copying and License
 
 Super Turr game is distributed under the [GNU GPL 2.0 license](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html).<br>
+
 SDL, SDL_mixer and SDL_image libraries contained in Windows game version are distributed under the terms of [GNU
 LGPL license](http://www.gnu.org/copyleft/lesser.html). The libraries and its
 source code can be downloaded from [http://www.libsdl.org/](http://www.libsdl.org/)
