@@ -39,7 +39,8 @@ Then run:
       make
 
 Pass your **include** and **lib** directory locations to the configure command with
-**CPPFLAGS=-I...** and **LDFLAGS=-L...** if needed. After the binary has been created,
+**CPPFLAGS=-I...** and **LDFLAGS=-L...** if needed.<br>
+After the binary has been created,
 put it in the main game directory.
 
 
