@@ -1,7 +1,7 @@
 # Building Super Turr
 
-## Building Alpha 19.05.25 on Windows
-
+## version: Alpha 19.05.25
+### Building on Windows
 get the [SuperTurr-Alpha190525-Windows.zip](https://github.com/khikiert/SuperTurr/releases/tag/WindowsAlpha19.05.25) archive.<br>
 the sources compile succesfully using gcc 7.2.0 on [MinGW](https://sourceforge.net/projects/mingw/).<br>
 compiling the game may require some other additional libraries. Detailed
@@ -19,7 +19,7 @@ then just place it in the main game directory.
 
 -------------------------------------------------------------------------------
 
-## Building Alpha 19.05.25 on MorphOS
+### Building on MorphOS
 
 get the [SuperTurr-Alpha190525-MorphOS.lha](https://github.com/khikiert/SuperTurr/releases/tag/MorphOSAlpha19.05.25) archive.<br>
 requirements for building on MorphOS:
@@ -40,3 +40,6 @@ Then type the following commands:
 pass your **include** and **lib** directory locations to the configure command with
 **CPPFLAGS=-I...** and **LDFLAGS=-L...** if needed. After the binary has been created,
 put it in the main game directory.
+
+
+-------------------------------------------------------------------------------
