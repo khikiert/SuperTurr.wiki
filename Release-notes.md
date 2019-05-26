@@ -105,7 +105,7 @@ edit appropriate ones of the above to change the set used in levels editor.
 
 ----------------------------------------------------
 
-### KNOWN BUGS
+## KNOWN BUGS
 
    - **[MOS / Windows ]** after losing life #0 the game continues with lives counter
                   showing -1...<br>
@@ -154,7 +154,7 @@ it all together by snajper :: snajperx (at) wp.pl
 
 ----------------------------------------------------
 
-### COPYING AND LICENSE
+## COPYING AND LICENSE
 
 Super Turr game is distributed under the GNU GPL license. For details, see the COPYING
 file included in the game archive.<br>
