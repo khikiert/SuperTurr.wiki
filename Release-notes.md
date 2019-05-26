@@ -125,12 +125,12 @@ Super Turr is a fan-made remake based on [Super Tux 0.1.3 source code](https://s
 the main game character is based on Turrican character created by Manfred Trenz.
 
 the **Alpha 19.05.25** version uses additional gfx from the following games:
-   - Gods ([Windows remake by JOTD](http://jotd.pagesperso-orange.fr/gods/), original Amiga game graphics designed by Bitmap Brothers)
-   - Turrican (Amiga version by Factor 5)
-   - Turrican II (Amiga version by Factor 5)
-   - Turrican 3 (Amiga version by Factor 5)
-   - Super Turrican (SNES version by Factor 5)
-   - Turrican 2005 (Mobile version by THQ)
+   - [Gods](https://en.wikipedia.org/wiki/Gods_(video_game)) (original Amiga game graphics designed by [Bitmap Brothers](https://en.wikipedia.org/wiki/The_Bitmap_Brothers), Super Turr uses tiles taken from [Windows remake by JOTD](http://jotd.pagesperso-orange.fr/gods/))
+   - [Turrican](https://en.wikipedia.org/wiki/Turrican) (Amiga version by [Factor 5](https://en.wikipedia.org/wiki/Factor_5))
+   - [Turrican II: The Final Fight](https://en.wikipedia.org/wiki/Turrican_II:_The_Final_Fight) (Amiga version by Factor 5)
+   - [Turrican 3: Payment Day](https://en.wikipedia.org/wiki/Mega_Turrican) (Amiga version by Factor 5)
+   - [Super Turrican](https://en.wikipedia.org/wiki/Super_Turrican_(SNES)) (SNES version by Factor 5)
+   - Turrican 2005 (Mobile version by [THQ](https://en.wikipedia.org/wiki/THQ))
 
 map tiles by [Buch](https://opengameart.org/users/buch)
 
@@ -139,12 +139,12 @@ title screen background image:
    - [https://opengameart.org/content/magma-spacescapes](https://opengameart.org/content/magma-spacescapes)
 
 using additional sfx from the following games:
-   - Turrican (Amiga version by Factor 5)
-   - Turrican II (Amiga version by Factor 5)
-   - Turrican 3 (Amiga version by Factor 5)
+   - [Turrican](https://en.wikipedia.org/wiki/Turrican) (Amiga version by Factor 5)
+   - [Turrican II: The Final Fight](https://en.wikipedia.org/wiki/Turrican_II:_The_Final_Fight) (Amiga version by Factor 5)
+   - [Turrican 3: Payment Day](https://en.wikipedia.org/wiki/Mega_Turrican) (Amiga version by Factor 5)
 
 the Super Turr Alpha 19.05.25 distribution contains following music modules:
-   - [Gods Title Remix](http://amp.dascene.net/downmod.php?index=6500) by Barry Leitch
+   - [Gods Title Remix](http://amp.dascene.net/downmod.php?index=6500) by [Barry Leitch](https://en.wikipedia.org/wiki/Barry_Leitch)
    - [Turrican Chip RMX](https://modarchive.org/index.php?request=view_by_moduleid&query=144894) by Malibu
 
 the remake idea, music (except the modules mentioned above), gfx modifications,
