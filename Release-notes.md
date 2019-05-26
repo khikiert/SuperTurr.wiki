@@ -41,8 +41,6 @@ the [MorphOS SuperTurr Alpha 19.05.25](https://github.com/khikiert/SuperTurr/rel
 
 -------------------------------------------------------------------------------
 
--------------------------------------------------------------------------------
-
 ### System requirements - Windows
 
 following additional libraries are required to run the Alpha 19.05.25 compilation:
@@ -60,8 +58,6 @@ different PCs running:
    - Windows XP SP3 (32-bit)
 in general, it should run on any Windows version that supports Super Tux 0.1.3
 
-
--------------------------------------------------------------------------------
 
 -------------------------------------------------------------------------------
 
