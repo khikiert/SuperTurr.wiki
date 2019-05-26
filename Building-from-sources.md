@@ -1,6 +1,6 @@
-# Building Super Turr Alpha 19.05.25
+# Building Super Turr
 
-## Building on Windows
+## Building Alpha 19.05.25 on Windows
 
 the sources compile succesfully using gcc 7.2.0 on [MinGW](https://sourceforge.net/projects/mingw/).<br>
 compiling the game may require some other additional libraries. Detailed
@@ -18,7 +18,7 @@ then just place it in the main game directory.
 
 -------------------------------------------------------------------------------
 
-## Building on MorphOS
+## Building Alpha 19.05.25 on MorphOS
 
 requirements:
    - [MorphOS SDK](https://morphos-team.net/downloads)
