@@ -9,12 +9,12 @@ The [Windows SuperTurr Alpha 19.05.25](https://github.com/khikiert/SuperTurr/rel
    - game source code (src\ directory)
    - gfx/sfx/music/game data (data\ directory)
    - Windows game binary (super_turr.exe)
-   - SDL 1.2.14 library (SDL.dll)
+   - [SDL](https://en.wikipedia.org/wiki/Simple_DirectMedia_Layer) 1.2.14 library (SDL.dll)
    - SDL_mixer 1.2.4 library (SDL_mixer.dll)
    - SDL_image 1.2.3 distribution libraries (SDL_image.dll, jpeg.dll,
      libpng1.dll, zlib.dll)
-   - the original Super Tux 0.1.3 readme files
-   - other files and directories contained in original Super Tux 0.1.3
+   - the original [Super Tux](https://en.wikipedia.org/wiki/SuperTux) 0.1.3 readme files
+   - other files and directories contained in Super Tux 0.1.3
      distribution and required for running the game or compiling the sources
 
 2. Game readme file (SuperTurr-Alpha190525-Windows_README.txt)
@@ -31,7 +31,7 @@ The [MorphOS SuperTurr Alpha 19.05.25](https://github.com/khikiert/SuperTurr/rel
    - gfx/sfx/music/game data (/data directory)
    - MorphOS game binary (super_turr)
    - the original Super Tux 0.1.3 readme files
-   - other files and directories contained in original Super Tux 0.1.3
+   - other files and directories contained in Super Tux 0.1.3
      distribution and required for running the game or compiling the sources
      (**NOTE:** configure.ac and Makefile.am contents have been modified a bit to
      get rid of warnings throwed by autogen.sh)
@@ -141,13 +141,13 @@ Using additional sfx from the following games:
    - [Turrican II: The Final Fight](https://en.wikipedia.org/wiki/Turrican_II:_The_Final_Fight) (Amiga version by Factor 5)
    - [Turrican 3: Payment Day](https://en.wikipedia.org/wiki/Mega_Turrican) (Amiga version by Factor 5)
 
-the Super Turr Alpha 19.05.25 distribution contains following music modules:
+The Super Turr Alpha 19.05.25 distribution contains following additional music modules:
    - [Gods Title Remix](http://amp.dascene.net/downmod.php?index=6500) by [Barry Leitch](https://en.wikipedia.org/wiki/Barry_Leitch)
    - [Turrican Chip RMX](https://modarchive.org/index.php?request=view_by_moduleid&query=144894) by Malibu
 
 The remake idea, music (except the modules mentioned above), gfx modifications,
 additional sprite frames, sfx ripping, source code modifications and putting
-it all together by snajper
+it all together by snajper.
 
 
 ----------------------------------------------------
@@ -158,6 +158,7 @@ Super Turr game is distributed under the [GNU GPL 2.0 license](https://www.gnu.o
 
 SDL, SDL_mixer and SDL_image libraries contained in Windows game version are distributed under the terms of [GNU
 LGPL license](http://www.gnu.org/copyleft/lesser.html). The libraries and its
-source code can be downloaded from [http://www.libsdl.org/](http://www.libsdl.org/)
+source code can be downloaded from [http://www.libsdl.org/](http://www.libsdl.org/).
+
 
 ----------------------------------------------------
