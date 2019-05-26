@@ -32,3 +32,5 @@
 ### Releases
    - [game binary and sources for Windows](https://github.com/khikiert/SuperTurr/releases/tag/WindowsAlpha19.05.25)
    - [game binary and sources for MorphOS](https://github.com/khikiert/SuperTurr/releases/tag/MorphOSAlpha19.05.25)
+
+-------------------------------------------------------------------------------
