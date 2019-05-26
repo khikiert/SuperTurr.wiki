@@ -4,7 +4,7 @@ Super Turr is a fan-made remake project based on [Super Tux](https://en.wikipedi
 
 ## Storyline
 
-after defeating The Machine, the hero flies back through the outer space. 
+After defeating The Machine, the hero flies back through the outer space. 
 Suddenly an unknown force begins to bend the flight trajectory, leading him
 straight towards an unknown planet. His spaceship gets damaged, as well as the
 armor. Thankfully he lands safely on the water, but there is no way back from
