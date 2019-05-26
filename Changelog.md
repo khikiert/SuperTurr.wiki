@@ -23,7 +23,7 @@
   displayed)
    - some of the game fonts have been changed
    - parts of the source code have been edited to suit the game needs (player and
-  enemies behaviour, added some sfx, looping in-game modules etc.)
+  enemies behaviour, added some sfx, looping in-game music etc.)
    - note that the game is in early **ALPHA** version! Do not be surprised
   if the sources appear to be messed up. This release is intended to give just
   a preview of what the gameplay looks like in its current state (and also to
