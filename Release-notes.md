@@ -33,7 +33,7 @@ The [MorphOS SuperTurr Alpha 19.05.25](https://github.com/khikiert/SuperTurr/rel
    - the original Super Tux 0.1.3 readme files
    - other files and directories contained in original Super Tux 0.1.3
      distribution and required for running the game or compiling the sources
-     (note: configure.ac and Makefile.am contents have been modified a bit to
+     (**NOTE:** configure.ac and Makefile.am contents have been modified a bit to
      get rid of warnings throwed by autogen.sh)
 
 2. Game readme file (SuperTurr-Alpha190525-MorphOS_README.txt)
@@ -113,6 +113,7 @@ Edit appropriate ones of the above to change the set used in levels editor.
    - **[MOS]** no menu background transparency (although it's probably the powerSDL libs
         issue)
 
+
 ----------------------------------------------------
 
 ### Credits
@@ -146,7 +147,7 @@ the Super Turr Alpha 19.05.25 distribution contains following music modules:
 
 The remake idea, music (except the modules mentioned above), gfx modifications,
 additional sprite frames, sfx ripping, source code modifications and putting
-it all together by snajper :: snajperx (at) wp.pl
+it all together by snajper
 
 
 ----------------------------------------------------
