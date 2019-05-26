@@ -1,6 +1,6 @@
 # Welcome to the Super Turr wiki!
 
-Super Turr is a fan-made remake project based on [Super Tux 0.1.3 game source code](https://sourceforge.net/projects/super-tux/files/supertux/0.1.3/). The game plot draws from [Turrican](https://en.wikipedia.org/wiki/Turrican) game series, telling a story placed between parts 2 and 3.
+Super Turr is a fan-made remake project based on [Super Tux](https://en.wikipedia.org/wiki/SuperTux) 0.1.3 game source code. The game plot draws from [Turrican](https://en.wikipedia.org/wiki/Turrican) game series, telling a story placed between parts 2 and 3.
 
 ## Storyline
 
