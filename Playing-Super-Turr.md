@@ -33,4 +33,6 @@ General game rules are much like in any [Super Mario Bros.](https://en.wikipedia
    - duck : down arrow
    - fire/run : space (right CTRL on Windows)
 * when running, the player can jump higher. Note that when you're in ball mode
-  holding or releasing the "run" key has no effect on your speed.
+  holding or releasing the "run" key has no effect on your speed
+* you have a specified amount of time to finish a level. When the time is up, you lose a life
+* search for hidden wall secrets :)
