@@ -2,7 +2,7 @@
 
 Super Turr is a fan-made remake project based on [Super Tux 0.1.3 game source code](https://sourceforge.net/projects/super-tux/files/supertux/0.1.3/). The game plot draws from [Turrican](https://en.wikipedia.org/wiki/Turrican) game series, telling a story placed between parts 2 and 3.
 
-### STORYLINE
+## STORYLINE
 
 after defeating The Machine, the hero flies back through the outer space. 
 Suddenly an unknown force begins to bend the flight trajectory, leading him
