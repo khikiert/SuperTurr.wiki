@@ -1,6 +1,6 @@
 # Welcome to the Super Turr wiki!
 
-Super Turr is a fan-made remake project based on [Super Tux](https://en.wikipedia.org/wiki/SuperTux) 0.1.3 game source code. The game plot draws from [Turrican](https://en.wikipedia.org/wiki/Turrican) game series, telling a story placed between parts 2 and 3. Keep in mind, though, that unlike the Turrican series it's not a shoot-em'up type of game, more being a [Super Mario Bros](https://en.wikipedia.org/wiki/Super_Mario_Bros.)-style platformer.
+Super Turr is a fan-made remake project based on [Super Tux](https://en.wikipedia.org/wiki/SuperTux) 0.1.3 game source code. The game plot draws from [Turrican](https://en.wikipedia.org/wiki/Turrican) game series, telling a story placed between parts 2 and 3. Unlike the Turrican series, though, it's not a shoot-em'up type of game, more being a [Super Mario Bros](https://en.wikipedia.org/wiki/Super_Mario_Bros.)-style platformer.
 
 ## Storyline
 
