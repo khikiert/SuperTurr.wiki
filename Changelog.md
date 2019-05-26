@@ -17,14 +17,14 @@
   T2-style one)
    - added a few sprite animation frames (to make walkers movement look more
   naturally)
-   - most of SFX have been changed and also added a few music modules (details in the credits section)
+   - most of SFX have been changed and also added a few new music modules
    - replaced game title screen, also applied something that could be considered
   as a title gfx fade-in effect (which is actually a sequence of PNGs
   displayed)
    - some of the game fonts have been changed
    - parts of the source code have been edited to suit the game needs (player and
   enemies behaviour, added some sfx, looping in-game modules etc.)
-   - note that the game is in early **-->** **ALPHA** **<--** version! Do not be surprised
+   - note that the game is in early **ALPHA** version! Do not be surprised
   if the sources appear to be messed up. This release is intended to give just
   a preview of what the gameplay looks like in its current state (and also to
   show that the project is not dead yet ;))
