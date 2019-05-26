@@ -1,8 +1,8 @@
 # Super Turr Game Rules
 
-* general game rules are much like in any Mario clone.
+* general game rules are much like in any [Super Mario Bros.](https://en.wikipedia.org/wiki/Super_Mario_Bros.) clone.
 * you begin the game in ball mode. The ball
-  steering is similar to the one in Turrican II, except that:
+  steering is similar to the one in [Turrican II](https://en.wikipedia.org/wiki/Turrican_II:_The_Final_Fight), except that:
   1. it doesn't bounce after falling to the ground (I've decided not to
      implement that feature, as the game would be too difficult then)
   2. it's NOT invulnerable to enemies
