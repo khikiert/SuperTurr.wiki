@@ -10,7 +10,7 @@ straight towards an unknown planet. His spaceship gets damaged, as well as the
 armor. Thankfully he lands safely on the water, but there is no way back from
 the planet, as the strong magnetic field surrounds it. Now he must turn it off,
 which appears to be a difficult task due to an evil dragon guarding all of the
-machinery...
+machinery (and the fact that the planet is populated by walkers)...
 
 
 -------------------------------------------------------------------------------
