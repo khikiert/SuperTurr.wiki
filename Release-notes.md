@@ -1,6 +1,7 @@
-# Super Turr Alpha 19.05.25 release notes
+# Super Turr release notes
 
-## GAME CONTENTS - Windows
+## version: Alpha 19.05.25
+### Game contents - Windows
 
 the [Windows SuperTurr Alpha 19.05.25](https://github.com/khikiert/SuperTurr/releases/tag/WindowsAlpha19.05.25) distribution contains:
 
@@ -21,7 +22,7 @@ the [Windows SuperTurr Alpha 19.05.25](https://github.com/khikiert/SuperTurr/rel
 
 -------------------------------------------------------------------------------
 
-## GAME CONTENTS - MorphOS
+### Game contents - MorphOS
 
 the [MorphOS SuperTurr Alpha 19.05.25](https://github.com/khikiert/SuperTurr/releases/tag/MorphOSAlpha19.05.25) distribution contains:
 1. SuperTurr-Alpha190525-MorphOS.lha archive
@@ -42,7 +43,7 @@ the [MorphOS SuperTurr Alpha 19.05.25](https://github.com/khikiert/SuperTurr/rel
 
 -------------------------------------------------------------------------------
 
-## SYSTEM REQUIREMENTS - Windows
+### System requirements - Windows
 
 following additional libraries are required to run the Alpha 19.05.25 compilation:
    - libgcc_s_dw2-1.dll (i386 version)
@@ -64,7 +65,7 @@ in general, it should run on any Windows version that supports Super Tux 0.1.3
 
 -------------------------------------------------------------------------------
 
-## SYSTEM REQUIREMENTS - MorphOS
+### System requirements - MorphOS
 
 powerSDL libraries are required to run Super Turr on MorphOS. [Download
 them from aminet](http://aminet.net/package/dev/misc/powersdl_sdk), then run Install.
@@ -76,7 +77,7 @@ installed on Mac Mini running MorphOS 3.10
 
 ----------------------------------------------------
 
-## LEVELS EDITOR
+### Levels editor
 
 **NOTE:** the editor in MorphOS version theoretically works, but the editable
          level subset list displays nothing...
@@ -105,7 +106,7 @@ edit appropriate ones of the above to change the set used in levels editor.
 
 ----------------------------------------------------
 
-## KNOWN BUGS
+### Known bugs
 
    - **[MOS / Windows ]** after losing life #0 the game continues with lives counter
                   showing -1...<br>
@@ -118,7 +119,7 @@ edit appropriate ones of the above to change the set used in levels editor.
 
 ----------------------------------------------------
 
-## CREDITS
+### Credits
 
 Super Turr is a fan-made remake based on [Super Tux 0.1.3 source code](https://sourceforge.net/projects/super-tux/files/supertux/0.1.3/).
 	
@@ -154,7 +155,7 @@ it all together by snajper :: snajperx (at) wp.pl
 
 ----------------------------------------------------
 
-## COPYING AND LICENSE
+### Copying and License
 
 Super Turr game is distributed under the GNU GPL license. For details, see the COPYING
 file included in the game archive.<br>
