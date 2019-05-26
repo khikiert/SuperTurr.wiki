@@ -5,7 +5,7 @@
 the sources compile succesfully using gcc 7.2.0 on [MinGW](https://sourceforge.net/projects/mingw/).<br>
 compiling the game may require some other additional libraries. Detailed
 instructions on building your own Super Tux 0.1.3 compilation are not available
-on the Internet anymore, though they can be [found at https://web.archive.org](https://web.archive.org/web/20071108160400/http://supertux.lethargik.org/wiki/Building_on_Windows) (you can also check the INSTALL file contained in game directory).<br>
+on the Internet anymore, though they can be [found at web.archive.org](https://web.archive.org/web/20071108160400/http://supertux.lethargik.org/wiki/Building_on_Windows) (you can also check the INSTALL file contained in game directory).<br>
 with all of the required libraries present, running the following commands
 under MinGW should create the Windows game binary in /src directory:
 
