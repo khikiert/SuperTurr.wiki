@@ -1,5 +1,6 @@
 # Super Turr game rules
 
+## version: Alpha 19.05.25
 General game rules are much like in any [Super Mario Bros.](https://en.wikipedia.org/wiki/Super_Mario_Bros.) clone.
 * you begin the game in ball mode. The ball
   steering is similar to the one in [Turrican II](https://en.wikipedia.org/wiki/Turrican_II:_The_Final_Fight), except that:
