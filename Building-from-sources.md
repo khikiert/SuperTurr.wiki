@@ -2,6 +2,7 @@
 
 ## Building Alpha 19.05.25 on Windows
 
+get the [SuperTurr-Alpha190525-Windows.zip](https://github.com/khikiert/SuperTurr/releases/tag/WindowsAlpha19.05.25) archive.<br>
 the sources compile succesfully using gcc 7.2.0 on [MinGW](https://sourceforge.net/projects/mingw/).<br>
 compiling the game may require some other additional libraries. Detailed
 instructions on building your own Super Tux 0.1.3 compilation are not available
@@ -20,7 +21,8 @@ then just place it in the main game directory.
 
 ## Building Alpha 19.05.25 on MorphOS
 
-requirements:
+get the [SuperTurr-Alpha190525-MorphOS.lha](https://github.com/khikiert/SuperTurr/releases/tag/MorphOSAlpha19.05.25) archive.<br>
+requirements for building on MorphOS:
    - [MorphOS SDK](https://morphos-team.net/downloads)
    - [powerSDL SDK](http://aminet.net/package/dev/misc/powersdl_sdk)
 
