@@ -5,7 +5,7 @@
 Get the [SuperTurr-Alpha190525-Windows.zip](https://github.com/khikiert/SuperTurr/releases/tag/WindowsAlpha19.05.25) archive.<br>
 
 The sources compile succesfully using gcc 7.2.0 on [MinGW](https://sourceforge.net/projects/mingw/).<br>
-compiling the game may require some other additional libraries. Detailed
+Compiling the game may require some other additional libraries. Detailed
 instructions on building your own Super Tux 0.1.3 compilation are not available
 on the Internet anymore, though they can be [found at web.archive.org](https://web.archive.org/web/20071108160400/http://supertux.lethargik.org/wiki/Building_on_Windows) (you can also check the INSTALL file contained in game directory).<br>
 With all of the required libraries present, running the following commands
@@ -29,11 +29,10 @@ Requirements for building on MorphOS:
    - [powerSDL SDK](http://aminet.net/package/dev/misc/powersdl_sdk)
 
 The sources compile succesfully using gcc 2.95.3. Any other version (4/5/6)
-of the compiler throws errors. Run:
+of the compiler throws errors. Type the following command to switch to gcc 2.95.3:
 
       gccselect 2.95.3
-to switch to gcc 2.95.3.<br>
-Then type the following commands:
+Then run:
 
       autogen.sh
       configure
