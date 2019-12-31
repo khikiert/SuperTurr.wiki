@@ -1,5 +1,25 @@
 # Super Turr Changelog
 
+## version: Alpha 19.12.31
+### Build state
+   - added game intro
+   - added screen fade effect 
+   - added gameover track
+   - added several Turrican-sounds
+   - added version number info (displayed on title screen)
+   - adjusted sounds volume level
+   - fixed Super Tux 0.1.3 bug: after selecting CREDITS and returning back to
+  title screen the music played back even if it was turned off in options
+   - fixed Super Tux 0.1.3 bug: menu transparency didn't work on several OS-es
+  (replaced SDL_MapRGB() function with SDL_MapRGBA() in screen.cpp)
+   - fixed Super Tux 0.1.3 bug: menu rectangles in Key Settings was too wide
+   - fixed Super Tux 0.1.3 bug in texture.cpp SurfaceOpenGL::draw_stretched(float
+  x, float y, int sw, int sh, Uint8 alpha, bool update) method
+   - fixed Super Tux 0.1.3 bug in texture.cpp Surface::CaptureScreen() (it didn't
+  check the endianess)
+   - fixed: after losing last life the game continued with life counter showing -1
+   - many others :)
+
 ## version: Alpha 19.05.25
 ### Build state
    - several levels has been initially edited (replaced background, music, enemies
@@ -30,6 +50,7 @@
   show that the project is not dead yet ;))
 
 ### Releases
+   - [Windows game binary and sources](https://github.com/khikiert/SuperTurr/releases/tag/WindowsAlpha19.12.31)
    - [game binary and sources for Windows](https://github.com/khikiert/SuperTurr/releases/tag/WindowsAlpha19.05.25)
    - [game binary and sources for MorphOS](https://github.com/khikiert/SuperTurr/releases/tag/MorphOSAlpha19.05.25)
 
