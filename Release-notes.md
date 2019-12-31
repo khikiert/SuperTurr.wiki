@@ -7,7 +7,7 @@ The [Alpha 19.12.31 distribution](https://github.com/khikiert/SuperTurr/releases
 - SuperTurr-Alpha191231.tar.gz archive
    * game source code (src\ directory)
    * gfx/sfx/music/game data (data\ directory)
-   * Windows game binary (super_turr.exe)
+   * Windows game binary (superturr.exe)
    * [SDL](https://en.wikipedia.org/wiki/Simple_DirectMedia_Layer) 1.2.14 library (SDL.dll)
    * SDL_mixer 1.2.4 library (SDL_mixer.dll)
    * SDL_image 1.2.3 distribution libraries (SDL_image.dll, jpeg.dll,
