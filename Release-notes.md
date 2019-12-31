@@ -55,13 +55,13 @@ The [MorphOS SuperTurr Alpha 19.05.25 distribution](https://github.com/khikiert/
 
 ### System requirements - Windows
 
-Following additional libraries are required to run the Alpha 19.05.25 compilation:
+Following additional libraries are required to run the Alpha 19.12.31 compilation:
    - libgcc_s_dw2-1.dll (i386 version)
    - libstdc++-6.dll (i386 version)
    - libwinpthread-1.dll (i386 version)
 Suitable versions of both can be found in [MinGW development environment](https://sourceforge.net/projects/mingw/). Put them in the directory containing
 the game binary and it should launch without any errors by running
-super_turr.exe file.
+superturr.exe file.
 
 The included binary was succesfully tested with the above libraries on
 different PCs running:
@@ -77,8 +77,7 @@ In general, it should run on any Windows version that supports Super Tux 0.1.3.
 
 ### System requirements - MorphOS
 
-[powerSDL libraries](http://aminet.net/package/dev/misc/powersdl_sdk) are required to run Super Turr on MorphOS.<br>
-Launch the game by running super_turr file.
+[powerSDL libraries](http://aminet.net/package/dev/misc/powersdl_sdk) are required to run Super Turr on MorphOS.
 
 The included binary was succesfully tested with powerSDL 16.1 libraries
 installed on Mac Mini running MorphOS 3.10
@@ -125,10 +124,10 @@ Edit appropriate ones of the above to change the set used in levels editor.
    - **[ MOS ]** the game may hang up after finishing the last level
    - **[ general ]** the water splash sounds tend to overlap itself, resulting in an
          annoyingly loud volume
-   - FIXED **[MOS / Windows ]** after losing life #0 the game continues with lives counter
+   - **FIXED [MOS / Windows ]** after losing life #0 the game continues with lives counter
                   showing -1...<br>
-   - FIXED **[MOS]** displaying title gfx animation doesn't work<br>
-   - FIXED **[MOS]** no menu background transparency (although it's probably the powerSDL libs
+   - **FIXED [MOS]** displaying title gfx animation doesn't work<br>
+   - **FIXED [MOS]** no menu background transparency (although it's probably the powerSDL libs
         issue)
 
 
@@ -140,7 +139,7 @@ Super Turr is a fan-made remake based on [Super Tux 0.1.3 source code](https://s
 	
 The main game character is based on Turrican character created by [Manfred Trenz](https://en.wikipedia.org/wiki/Manfred_Trenz).
 
-The **Alpha 19.05.25** release uses additional gfx from the following games:
+The **Alpha 19.12.31** release uses additional gfx from the following games:
    - [Gods](https://en.wikipedia.org/wiki/Gods_(video_game)) (original Amiga game graphics designed by [Bitmap Brothers](https://en.wikipedia.org/wiki/The_Bitmap_Brothers), Super Turr uses tiles taken from [Windows remake by JOTD](http://jotd.pagesperso-orange.fr/gods/))
    - [Turrican](https://en.wikipedia.org/wiki/Turrican) (Amiga version by [Factor 5](https://en.wikipedia.org/wiki/Factor_5))
    - [Turrican II: The Final Fight](https://en.wikipedia.org/wiki/Turrican_II:_The_Final_Fight) (Amiga version by Factor 5)
@@ -159,7 +158,7 @@ Using additional sfx from the following games:
    - Turrican II: The Final Fight (Amiga version by Factor 5)
    - Turrican 3: Payment Day (Amiga version by Factor 5)
 
-The Super Turr Alpha 19.05.25 distribution contains following additional music modules:
+The Super Turr Alpha 19.12.31 distribution contains following additional music modules:
    - [Gods Title Remix](http://amp.dascene.net/downmod.php?index=6500) by [Barry Leitch](https://en.wikipedia.org/wiki/Barry_Leitch)
    - [Turrican Chip RMX](https://modarchive.org/index.php?request=view_by_moduleid&query=144894) by Malibu
 
