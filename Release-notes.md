@@ -3,6 +3,22 @@
 ## version: Alpha 19.05.25
 ### Game contents - Windows
 
+The [Alpha 19.12.31 distribution](https://github.com/khikiert/SuperTurr/releases/tag/WindowsAlpha19.12.31) contains:
+- SuperTurr-Alpha191231.tar.gz archive
+   * game source code (src\ directory)
+   * gfx/sfx/music/game data (data\ directory)
+   * Windows game binary (super_turr.exe)
+   * [SDL](https://en.wikipedia.org/wiki/Simple_DirectMedia_Layer) 1.2.14 library (SDL.dll)
+   * SDL_mixer 1.2.4 library (SDL_mixer.dll)
+   * SDL_image 1.2.3 distribution libraries (SDL_image.dll, jpeg.dll,
+     libpng1.dll, zlib.dll)
+   * SDL_gfx 2.0.25 library (libSDL_gfx-15.dll) and its sources for
+     compiling additional GFX functions
+   * the original [Super Tux](https://en.wikipedia.org/wiki/SuperTux) 0.1.3 readme files
+   * other files and directories contained in the original Super Tux 0.1.3
+     distribution and required for running the game or compiling the
+     sources
+
 The [Windows SuperTurr Alpha 19.05.25 distribution](https://github.com/khikiert/SuperTurr/releases/tag/WindowsAlpha19.05.25) contains:
 - SuperTurr-Alpha190525-Windows.zip archive
    * game source code (src\ directory)
@@ -41,6 +57,7 @@ The [MorphOS SuperTurr Alpha 19.05.25 distribution](https://github.com/khikiert/
 
 Following additional libraries are required to run the Alpha 19.05.25 compilation:
    - libgcc_s_dw2-1.dll (i386 version)
+   - libstdc++-6.dll (i386 version)
    - libwinpthread-1.dll (i386 version)
 Suitable versions of both can be found in [MinGW development environment](https://sourceforge.net/projects/mingw/). Put them in the directory containing
 the game binary and it should launch without any errors by running
@@ -100,13 +117,18 @@ Edit appropriate ones of the above to change the set used in levels editor.
 
 ### Known bugs
 
-   - **[MOS / Windows ]** after losing life #0 the game continues with lives counter
+   - **[ MOS ]** pressing right Ctrl in keyboard settings actually sets the bind to left
+         Ctrl... You can change the key bindings manually by editing
+         /.supertux/config file contents, but it won't work anyway<br>
+   - **[ MOS ]** sometimes the game hangs up on quitting (which has probably something
+         to do with the screen fade effect)
+   - **[ MOS ]** the game may hang up after finishing the last level
+   - **[ general ]** the water splash sounds tend to overlap itself, resulting in an
+         annoyingly loud volume
+   - FIXED **[MOS / Windows ]** after losing life #0 the game continues with lives counter
                   showing -1...<br>
-   - **[MOS]** displaying title gfx animation doesn't work<br>
-   - **[MOS]** pressing right Ctrl in keyboard settings actually sets the bind to left
-        Ctrl... You can change the key bindings manually by editing
-        /.supertux/config file, but it won't work anyway<br>
-   - **[MOS]** no menu background transparency (although it's probably the powerSDL libs
+   - FIXED **[MOS]** displaying title gfx animation doesn't work<br>
+   - FIXED **[MOS]** no menu background transparency (although it's probably the powerSDL libs
         issue)
 
 
@@ -152,7 +174,7 @@ it all together by snajper.
 
 Super Turr game is distributed under the [GNU GPL 2.0 license](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html).<br>
 
-SDL, SDL_mixer and SDL_image libraries contained in Windows game version are distributed under the terms of [GNU
+SDL, SDL_mixer, SDL_image and SDL_GFX libraries contained in Windows game version are distributed under the terms of [GNU
 LGPL license](http://www.gnu.org/copyleft/lesser.html). The libraries and its
 source code can be downloaded from [http://www.libsdl.org/](http://www.libsdl.org/).
 
