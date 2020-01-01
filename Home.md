@@ -5,7 +5,7 @@ Super Turr is a fan-made game remake project based on [Super Tux](https://en.wik
 Latest Super Turr release:
 * [Alpha 19.12.31](https://github.com/khikiert/SuperTurr/releases/tag/WindowsAlpha19.12.31)
 
-Older releases:
+Previous releases:
 * [Alpha 19.05.25 for Windows](https://github.com/khikiert/SuperTurr/releases/tag/WindowsAlpha19.05.25)
 * [Alpha 19.05.25 for MorphOS](https://github.com/khikiert/SuperTurr/releases/tag/MorphOSAlpha19.05.25)
 
