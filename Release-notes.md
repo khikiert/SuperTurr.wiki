@@ -1,7 +1,7 @@
 # Super Turr release notes
 
-## version: Alpha 19.05.25
-### Game contents - Windows
+## version: Alpha 19.12.31
+### Game contents
 
 The [Alpha 19.12.31 distribution](https://github.com/khikiert/SuperTurr/releases/tag/WindowsAlpha19.12.31) contains:
 - SuperTurr-Alpha191231.tar.gz archive
@@ -18,6 +18,9 @@ The [Alpha 19.12.31 distribution](https://github.com/khikiert/SuperTurr/releases
    * other files and directories contained in the original Super Tux 0.1.3
      distribution and required for running the game or compiling the
      sources
+
+## version: Alpha 19.05.25
+### Game contents - Windows
 
 The [Windows SuperTurr Alpha 19.05.25 distribution](https://github.com/khikiert/SuperTurr/releases/tag/WindowsAlpha19.05.25) contains:
 - SuperTurr-Alpha190525-Windows.zip archive
