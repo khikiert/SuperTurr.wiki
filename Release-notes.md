@@ -3,7 +3,7 @@
 ## version: Alpha 19.12.31
 ### Game contents
 
-The [Alpha 19.12.31 distribution](https://github.com/khikiert/SuperTurr/releases/tag/WindowsAlpha19.12.31) contains:
+The [Alpha 19.12.31 distribution](https://github.com/khikiert/SuperTurr/releases/tag/Alpha19.12.31) contains:
 - SuperTurr-Alpha191231.tar.gz archive
    * game source code (src\ directory)
    * gfx/sfx/music/game data (data\ directory)
