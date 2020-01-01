@@ -7,6 +7,7 @@
    - added gameover track
    - added several Turrican-sounds
    - added version number info (displayed on title screen)
+   - added "bumped from underneath" walker sprites
    - adjusted sounds volume level
    - fixed Super Tux 0.1.3 bug: after selecting CREDITS and returning back to
   title screen the music played back even if it was turned off in options
@@ -18,6 +19,7 @@
    - fixed Super Tux 0.1.3 bug in texture.cpp Surface::CaptureScreen() (it didn't
   check the endianess)
    - fixed: after losing last life the game continued with life counter showing -1
+   - the title fade-in animation now makes use of SDL_gfx libraries (in previous releases it was just a set of bitmaps displayed and didn't work on MorphOS/AmigaOS)
    - many others :)
 
 ## version: Alpha 19.05.25
