@@ -61,7 +61,7 @@ The [MorphOS SuperTurr Alpha 19.05.25 distribution](https://github.com/khikiert/
 
 ### System requirements - Windows
 
-Following additional libraries are required to run the Alpha 19.12.31 compilation:
+Following additional libraries are required to run the Alpha 19.12.31 compilation on Windows:
    - libgcc_s_dw2-1.dll (i386 version)
    - libstdc++-6.dll (i386 version)
    - libwinpthread-1.dll (i386 version)
