@@ -128,8 +128,8 @@ Edit appropriate ones of the above to change the set used in levels editor.
    - **[ MOS ]** sometimes the game hangs up on quitting (which has probably something
          to do with the screen fade effect)
    - **[ MOS ]** the game may hang up after finishing the last level
-   - **[ general ]** the water splash sounds tend to overlap each other, resulting in an
-         annoyingly loud volume
+   - **[ general ]** the water splash sounds tend to overlap each other, causing the
+         volume to be annoyingly high
    - **FIXED [MOS / Windows ]** after losing life #0 the game continues with lives counter
                   showing -1...<br>
    - **FIXED [MOS]** displaying title gfx animation doesn't work<br>
