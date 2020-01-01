@@ -3,7 +3,7 @@
 ## version: Alpha 19.12.31
 Get the [SuperTurr-Alpha191231.tar.gz](https://github.com/khikiert/SuperTurr/releases/tag/WindowsAlpha19.12.31) archive.<br>
 
-Generally the build instructions are similar to the ones on previous versions. Having all of the required libraries present you just need to:
+Generally the build instructions are similar to the ones on previous versions. Having all of the required libraries present (see the release readme file) you just need to:
 
       ./autogen.sh
       ./configure
