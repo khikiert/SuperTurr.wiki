@@ -57,7 +57,7 @@
   show that the project is not dead yet ;))
 
 ### Releases
-   - [Alpha-19.12.31 Windows game binary and sources](https://github.com/khikiert/SuperTurr/releases/tag/WindowsAlpha19.12.31)
+   - [Alpha-19.12.31 Windows game binary and sources](https://github.com/khikiert/SuperTurr/releases/tag/Alpha19.12.31)
    - [Alpha-19.05.25 game binary and sources for Windows](https://github.com/khikiert/SuperTurr/releases/tag/WindowsAlpha19.05.25)
    - [Alpha-19.05.25 game binary and sources for MorphOS](https://github.com/khikiert/SuperTurr/releases/tag/MorphOSAlpha19.05.25)
 
