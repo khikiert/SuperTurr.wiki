@@ -19,6 +19,9 @@ The [Alpha 19.12.31 distribution](https://github.com/khikiert/SuperTurr/releases
      distribution and required for running the game or compiling the
      sources
 
+
+-------------------------------------------------------------------------------
+
 ## version: Alpha 19.05.25
 ### Game contents - Windows
 
