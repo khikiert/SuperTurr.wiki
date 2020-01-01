@@ -128,7 +128,7 @@ Edit appropriate ones of the above to change the set used in levels editor.
    - **[ MOS ]** sometimes the game hangs up on quitting (which has probably something
          to do with the screen fade effect)
    - **[ MOS ]** the game may hang up after finishing the last level
-   - **[ general ]** the water splash sounds tend to overlap itself, resulting in an
+   - **[ general ]** the water splash sounds tend to overlap each other, resulting in an
          annoyingly loud volume
    - **FIXED [MOS / Windows ]** after losing life #0 the game continues with lives counter
                   showing -1...<br>
@@ -170,7 +170,7 @@ The Super Turr Alpha 19.12.31 distribution contains following additional music m
 
 The remake idea, music (except the modules mentioned above), gfx modifications,
 additional sprite frames, sfx ripping, source code modifications and putting
-it all together by snajper.
+it all together by Krystian Hikiert.
 
 
 ----------------------------------------------------
