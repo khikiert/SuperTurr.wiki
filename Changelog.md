@@ -11,8 +11,9 @@
    - adjusted sounds volume level
    - fixed Super Tux 0.1.3 bug: after selecting CREDITS and returning back to
   title screen the music played back even if it was turned off in options menu
-   - fixed Super Tux 0.1.3 bug: menu transparency didn't work on several OS-es
-  (replaced SDL_MapRGB() function with SDL_MapRGBA() in screen.cpp)
+   - fixed Super Tux 0.1.3 bug: menu background transparency didn't work on
+  several OS-es (replaced SDL_MapRGB() function with SDL_MapRGBA() in
+  screen.cpp)
    - fixed Super Tux 0.1.3 bug: menu rectangle in Key Settings was too wide
    - fixed Super Tux 0.1.3 bug in texture.cpp: SurfaceOpenGL::draw_stretched(float
   x, float y, int sw, int sh, Uint8 alpha, bool update) method
