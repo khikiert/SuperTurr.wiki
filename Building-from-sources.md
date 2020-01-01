@@ -1,5 +1,14 @@
 # Building Super Turr
 
+## version: Alpha 19.12.31
+Generally the build instructions are similar to the ones on previous versions. Having all of the required libraries present you just need to:
+
+      ./autogen.sh
+      ./configure
+      make
+      cp src/[binary] .
+
+
 ## version: Alpha 19.05.25
 ### Building on Windows
 Get the [SuperTurr-Alpha190525-Windows.zip](https://github.com/khikiert/SuperTurr/releases/tag/WindowsAlpha19.05.25) archive.<br>
